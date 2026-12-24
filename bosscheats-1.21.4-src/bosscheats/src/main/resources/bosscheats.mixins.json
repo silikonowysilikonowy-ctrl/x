@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "boss.cheats.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["XrayMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

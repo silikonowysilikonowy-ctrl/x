@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "bosscheats",
+  "version": "1.0.0",
+  "name": "BossCheats",
+  "description": "Singleplayer cheat menu. Right Shift opens it.",
+  "environment": "client",
+  "mixins": ["bosscheats.mixins.json"],
+  "entrypoints": { "client": ["boss.cheats.BossCheats"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.4", "java": ">=21", "fabric-api": "*" }
+}
